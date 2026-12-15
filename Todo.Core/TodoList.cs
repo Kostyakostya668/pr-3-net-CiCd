@@ -1,4 +1,7 @@
-﻿namespace Todo.Core;
+﻿using System.IO;
+using System.Text.Json;
+
+namespace Todo.Core;
 
 public class TodoList
 {
@@ -20,4 +23,35 @@ public class TodoList
             StringComparison.OrdinalIgnoreCase));
     
     public int Count => _items.Count;
+    
+    public void Save(string path)
+    {
+        JsonSerializerOptions options = new JsonSerializerOptions
+        {
+            WriteIndented = true
+        };
+
+        string json = JsonSerializer.Serialize(Items, options);
+        string filePath = Path.GetFullPath(path);
+        string tempPath = filePath + "." + Guid.NewGuid() + ".tmp";
+
+        try
+        {
+            File.WriteAllText(tempPath, json);
+            File.Move(tempPath, filePath, overwrite: true);
+        }
+        finally
+        {
+            File.Delete(tempPath);
+        }
+    }
+
+    public void Load(string path)
+    {
+        string json = File.ReadAllText(path);
+        List<TodoItem> loadedItems = JsonSerializer.Deserialize<List<TodoItem>>(json) ?? throw new InvalidDataException("В файле нет списка задач");
+
+        _items.Clear();
+        _items.AddRange(loadedItems);
+    }
 }
