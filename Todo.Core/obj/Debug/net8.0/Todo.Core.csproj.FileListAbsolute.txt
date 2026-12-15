@@ -1,0 +1,13 @@
+C:\zadania\ИнструментальыеИнструментыРазраба\pr-3\TodoSolution\Todo.Core\bin\Debug\net8.0\Todo.Core.deps.json
+C:\zadania\ИнструментальыеИнструментыРазраба\pr-3\TodoSolution\Todo.Core\bin\Debug\net8.0\Todo.Core.dll
+C:\zadania\ИнструментальыеИнструментыРазраба\pr-3\TodoSolution\Todo.Core\bin\Debug\net8.0\Todo.Core.pdb
+C:\zadania\ИнструментальыеИнструментыРазраба\pr-3\TodoSolution\Todo.Core\obj\Debug\net8.0\Todo.Core.GeneratedMSBuildEditorConfig.editorconfig
+C:\zadania\ИнструментальыеИнструментыРазраба\pr-3\TodoSolution\Todo.Core\obj\Debug\net8.0\Todo.Core.AssemblyInfoInputs.cache
+C:\zadania\ИнструментальыеИнструментыРазраба\pr-3\TodoSolution\Todo.Core\obj\Debug\net8.0\Todo.Core.AssemblyInfo.cs
+C:\zadania\ИнструментальыеИнструментыРазраба\pr-3\TodoSolution\Todo.Core\obj\Debug\net8.0\Todo.Core.csproj.CoreCompileInputs.cache
+C:\zadania\ИнструментальыеИнструментыРазраба\pr-3\TodoSolution\Todo.Core\obj\Debug\net8.0\Todo.Core.sourcelink.json
+C:\zadania\ИнструментальыеИнструментыРазраба\pr-3\TodoSolution\Todo.Core\obj\Debug\net8.0\Todo.Core.dll
+C:\zadania\ИнструментальыеИнструментыРазраба\pr-3\TodoSolution\Todo.Core\obj\Debug\net8.0\refint\Todo.Core.dll
+C:\zadania\ИнструментальыеИнструментыРазраба\pr-3\TodoSolution\Todo.Core\obj\Debug\net8.0\Todo.Core.pdb
+C:\zadania\ИнструментальыеИнструментыРазраба\pr-3\TodoSolution\Todo.Core\obj\Debug\net8.0\ref\Todo.Core.dll
+C:\zadania\ИнструментальыеИнструментыРазраба\pr-3\TodoSolution\Todo.Core\obj\Debug\net8.0\Todo.Core.csproj.Up2Date
